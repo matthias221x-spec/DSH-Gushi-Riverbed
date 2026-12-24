@@ -17,7 +17,7 @@ A long conversation keeps growing. The host can only see a bounded window; at th
 
 ## What this is not
 
-This is **not** a long-term memory system like Mem0 — that is a separate system, still unfinished; do not conflate them. Riverbed solves one thing: **generational handover**. Instead of DSH context compression (which collapses information), it rolls over at roughly 680k tokens with a provenance-carrying whole-generation overview, so a long conversation continues without amnesia. This mirror is not the latest version; the designer has used it daily for a month and it holds up. Updates will be synced here.
+This is **not** a long-term memory system like Mem0. Riverbed solves one thing: **generational handover**. Instead of DSH context compression (which collapses information), it rolls over at roughly 680k tokens with a provenance-carrying whole-generation overview, so a long conversation continues without amnesia. This mirror is not the latest version; the designer has used it daily for a month and it holds up. Updates will be synced here.
 
 ## Principles
 
