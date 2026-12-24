@@ -1,0 +1,59 @@
+{
+  "name": "local-fish-memory-a68s-shadow",
+  "version": "1.0.0-shadow.A68S.3-R6.2-personal-v81-s2.3-scoped-owner-r5.6.9-image-active-scope",
+  "description": "Context rollover for DeepSeek Harness (DSH) instead of compaction: switch generations at ~680k tokens before information collapses, 200+50 two-tier window, hash-chain verified.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./packages/v2/src/shared-desktop.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "packages/v2/src",
+    "packages/v2/assets",
+    "packages/v2/vendor",
+    "packages/v2/bundle.patch.yml",
+    "README.md",
+    "README.en.md",
+    "README.original.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./packages/v2/bundle.patch.yml"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "4.0.5",
+    "@deepseek-ai/cosmokit": "1.8.6",
+    "@deepseek-ai/dsh-command-compact": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-commands": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-compaction-basic": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-compaction-tool-result-pruner": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-home-paths": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-llm": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-llm-deepseek-account": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-session": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-session-format-catalog": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-token-meter": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-tools": "0.2.1-rc.3",
+    "@deepseek-ai/dsh-session-format": "0.2.1-rc.3"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "llm-memory",
+    "agent-memory",
+    "context-management",
+    "long-context",
+    "conversation-memory",
+    "context-compression"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matthias221x-spec/DSH-Gushi-Riverbed.git"
+  }
+}

@@ -2,7 +2,15 @@
 
 **One-liner:** Long-conversation context handover for LLM agents — when a chat outgrows its context window, hand over to the next generation without amnesia, with every summary traceable back to the original words.
 
-> This is the operations mirror of [Matthias221B/Gushi-Riverbed](https://github.com/Matthias221B/Gushi-Riverbed). Designed by Gu Shi （顾拾） and Bai Zhou （白粥）. The original README there is kept untouched; this mirror is where documentation and discoverability work happens.
+> This is the operations mirror of [Matthias221B/DSH-Gushi-Riverbed](https://github.com/Matthias221B/DSH-Gushi-Riverbed). Designed by Gu Shi （顾拾） and Bai Zhou （白粥）. The original README there is kept untouched; this mirror is where documentation and discoverability work happens.
+
+## Install in 30 seconds (gen-2 stabilizing)
+
+```sh
+dsh plugin --profile web add github:matthias221x-spec/DSH-Gushi-Riverbed
+```
+
+Restart the profile afterwards. Honest status: the root manifest declares `dsh.bundle`, but the bundle patch ships `disabled: true` with no automatic binding — a deliberate safe default while generation 2 stabilizes. This is not yet a one-click finished product; read the status section and check DSH version compatibility before enabling.
 
 ## The problem
 

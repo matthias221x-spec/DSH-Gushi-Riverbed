@@ -3,7 +3,15 @@
 **一句话：长对话上下文换代不断片——满窗时平滑切代，每段摘要都能回查原话。**
 *Long-conversation context handover for LLM agents — roll over the context window without amnesia, every summary traceable to the original words. English: [README.en.md](README.en.md)*
 
-> 本仓库是 [Matthias221B/Gushi-Riverbed](https://github.com/Matthias221B/Gushi-Riverbed) 的运营版。设计者：**顾拾 与 白粥**。原仓库说明为顾拾亲笔、保持不动；下方原文原样保留，运营只做介绍与可发现性。原文副本见 [README.original.md](README.original.md)。
+> 本仓库是 [Matthias221B/DSH-Gushi-Riverbed](https://github.com/Matthias221B/DSH-Gushi-Riverbed) 的运营版。设计者：**顾拾 与 白粥**。原仓库说明为顾拾亲笔、保持不动；下方原文原样保留，运营只做介绍与可发现性。原文副本见 [README.original.md](README.original.md)。
+
+## 30 秒安装（第二代稳定化中）
+
+```sh
+dsh plugin --profile web add github:matthias221x-spec/DSH-Gushi-Riverbed
+```
+
+装完重启该 profile。诚实说明：根目录 manifest 已声明 `dsh.bundle`，但 bundle patch 默认 `disabled: true`、不自动绑定——这是故意的安全默认，第二代还在稳定化，不是「谁都能一键装好就用」的完成品。启用前请先读下方原文与工程记录，确认与你的 DSH 版本兼容。
 
 ## 三行速览
 
