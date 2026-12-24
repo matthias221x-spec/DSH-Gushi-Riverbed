@@ -1,4 +1,4 @@
-# DSH-Gushi-Riverbed · 长对话上下文换代与记忆溯源
+# DSH-Gushi-Riverbed · 长对话上下文换代（不用压缩、防信息坍缩）
 
 **一句话：长对话上下文换代不断片——满窗时平滑切代，每段摘要都能回查原话。**
 *Long-conversation context handover for LLM agents — roll over the context window without amnesia, every summary traceable to the original words. English: [README.en.md](README.en.md)*
@@ -11,13 +11,13 @@
 - **怎么解决**：200+50 双层窗口（近 200 轮对话完整保留、工具轨迹收口近 50 轮）、按日记忆账本生成带日标出处的整代总概、原始记录只增不删、哈希链校验与原子事务保跨代不断裂。
 - **现在到哪**：第一代在跑，第二代稳定化阶段，还没到「谁都能一键安装」；未验项写在工程记录里，不藏。
 
-## 与同类区别
+## 定位（别误会）
 
-不给记忆打分、不按「重要性」筛选（区别于 Mem0 / Letta 的重要性路线）——只保证留下来的东西，能回去核对原话。
+这不是 Mem0 那类长期记忆系统——长期记忆是另一个系统、还没搞完，不要混为一谈。它只解决一件事：**换代**。不用 DSH 的上下文压缩（压缩会造成信息坍缩），改在约 68 万 token 节点换代：整代总概带出处、原话可回查，长对话不断片。这版不是最新版，设计者已实际用了一个月，够用；更新版后续同步。
 
 ## 关键词
 
-LLM agent · long-term memory · context window · context compression · conversation handover · provenance · DeepSeek Harness (DSH)
+LLM agent · context window · context handover · generation rollover · anti-compaction · provenance · DeepSeek Harness (DSH)
 
 ---
 

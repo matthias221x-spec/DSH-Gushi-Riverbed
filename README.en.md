@@ -15,6 +15,10 @@ A long conversation keeps growing. The host can only see a bounded window; at th
 - **Original words are append-only:** the raw session record is never deleted. Overviews are indexes with source coordinates; you can look up the original wording by date, keyword, or semantics — no summary drift, no old instructions mistaken for current ones.
 - **Hash-chain integrity:** every handover and state transition is protected by hash-chain verification, a protected recent window, and atomic transactions — cross-generation evolution stays unbroken, auditable, and rollback-able.
 
+## What this is not
+
+This is **not** a long-term memory system like Mem0 — that is a separate system, still unfinished; do not conflate them. Riverbed solves one thing: **generational handover**. Instead of DSH context compression (which collapses information), it rolls over at roughly 680k tokens with a provenance-carrying whole-generation overview, so a long conversation continues without amnesia. This mirror is not the latest version; the designer has used it daily for a month and it holds up. Updates will be synced here.
+
 ## Principles
 
 - No scoring people, no ranking memories by "importance".
