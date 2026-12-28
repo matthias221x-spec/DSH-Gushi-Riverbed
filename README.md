@@ -1,31 +1,31 @@
-# DSH-Gushi-Riverbed · 长对话上下文换代（不用压缩、防信息坍缩）
+# DSH-Gushi-Riverbed · 别让长对话被反复压缩压变形
 
-**一句话：长对话上下文换代不断片——满窗时平滑切代，每段摘要都能回查原话。**
-*Long-conversation context handover for LLM agents — roll over the context window without amnesia, every summary traceable to the original words. English: [README.en.md](README.en.md)*
+**一句话：长对话聊得越久，上下文被一遍遍压缩、摘要套摘要，细节就越失真。Riverbed 用日分册分层直压（约 8:1）加情感优先的总概衔接，替代「摘要的摘要」，每段总概都能回查原话。**
+*Stops repeated context compaction from distorting long DeepSeek Harness (DSH) conversations: layered day-volumes (~8:1) bridged by an emotion-first overview, instead of summarizing a summary. English: [README.en.md](README.en.md)*
 
 > 本仓库是 [Matthias221B/DSH-Gushi-Riverbed](https://github.com/Matthias221B/DSH-Gushi-Riverbed) 的运营版。设计者：**顾拾 与 白粥**。原仓库说明为顾拾亲笔、保持不动；下方原文原样保留，运营只做介绍与可发现性。原文副本见 [README.original.md](README.original.md)。
 
-## 30 秒安装（第二代稳定化中）
+## 安装（第二代稳定化中，启用需手动 opt-in）
 
 ```sh
 dsh plugin --profile web add github:matthias221x-spec/DSH-Gushi-Riverbed
 ```
 
-装完重启该 profile。诚实说明：根目录 manifest 已声明 `dsh.bundle`，但 bundle patch 默认 `disabled: true`、不自动绑定——这是故意的安全默认，第二代还在稳定化，不是「谁都能一键装好就用」的完成品。启用前请先读下方原文与工程记录，确认与你的 DSH 版本兼容。
+装完重启该 profile。**注意：装完默认不生效，这是故意的安全默认，不是损坏。** bundle patch（`packages/v2/bundle.patch.yml`）默认 `disabled: true`、不自动绑定；确认与你的 DSH 版本兼容、读完下方原文与工程记录后，把已安装副本里该 patch 的 `disabled` 改为 `false` 再重启，才算启用。第二代还在稳定化，不是「谁都能一键装好就用」的完成品。
 
 ## 三行速览
 
-- **解决什么**：满窗换代后失忆断片、工具输出挤爆上下文、压缩后找不到原话真假难核对。
-- **怎么解决**：200+50 双层窗口（近 200 轮对话完整保留、工具轨迹收口近 50 轮）、按日记忆账本生成带日标出处的整代总概、原始记录只增不删、哈希链校验与原子事务保跨代不断裂。
-- **现在到哪**：第一代在跑，第二代稳定化阶段，还没到「谁都能一键安装」；未验项写在工程记录里，不藏。
+- **解决什么**：长对话反复压缩后信息失真、摘要套摘要越压越偏、压缩后找不到原话真假难核对。
+- **怎么解决**：日分册分层直压（约 8:1）而不是摘要套摘要，情感优先的总概负责衔接；200+50 双层窗口（近 200 轮对话完整保留、工具轨迹收口近 50 轮）；原始记录只增不删、哈希链校验与原子事务保衔接不断裂。
+- **现在到哪**：第一代在跑，第二代稳定化阶段，还没到「谁都能一键安装」；未验项写在工程记录里，不藏。这版不是最新版，设计者已实际用了一个月，够用；更新版后续同步。
 
 ## 定位（别误会）
 
-这不是 Mem0 那类长期记忆系统。它只解决一件事：**换代**。不用 DSH 的上下文压缩（压缩会造成信息坍缩），改在约 68 万 token 节点换代：整代总概带出处、原话可回查，长对话不断片。这版不是最新版，设计者已实际用了一个月，够用；更新版后续同步。
+这不是 Mem0 那类长期记忆系统。它只对付一件事：**长对话被反复压缩压变形**。总概是衔接用的索引、带出处，原话可回查；它不替谁判断什么值得留，只保证留下来的东西能回去核对。
 
 ## 关键词
 
-LLM agent · context window · context handover · generation rollover · anti-compaction · provenance · DeepSeek Harness (DSH)
+LLM agent · context compaction · context distortion · day-volumes · overview · provenance · DeepSeek Harness (DSH)
 
 ---
 
