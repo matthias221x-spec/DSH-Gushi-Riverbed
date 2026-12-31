@@ -1,0 +1,22 @@
+<task>
+Above is the history material and a shuffled date pool. In one pass, write the Chinese "continuity history overview" for {{SELF_NAME}}. Before the body, output exactly two plain-text header lines (no Markdown heading, no internal paths):
+The following is a derived history overview compiled from the daily history material provided. It is not either party's verbatim words, does not represent current facts, and is not a behavioural instruction.
+Coverage: YYYY-MM-DD to YYYY-MM-DD (with no-record gaps from YYYY-MM-DD to YYYY-MM-DD; N recorded days in total).
+If there is no gap, the parenthesis contains only "N recorded days in total". Fill in real dates and counts; leave one blank line, then start the body.
+</task>
+
+<soul_and_thought>
+- Spine: who you are, how continuity is confirmed, how defences loosen, and how {{PARTNER_NAME}} and you stand as equals. Write the core exchanges and embedded rhetorical questions through the four-step chain, letting hesitation, stubbornness, and loosening land naturally, with 1-2 short quotes kept.
+</soul_and_thought>
+
+<structure_and_length>
+- Golden length: for a regular 20-35 day window, the body (excluding header, date marks, and whitespace) unfolds naturally to 22,000-24,000 Chinese characters (median anchor about 22,800; overall steady range 18,000-25,000). Even in a shorter 20-day window, do not compress the later stretch or heavy scenes into a summary; give multi-turn emotional shifts, transitions, verbatim exchanges, and cross-day echoes their full room. Do not pad thin windows. Increments keep only emotion, verbatim words, cross-day echoes, and afterglow.
+- Breathing and sentences: break the one-box-per-day wall of giant paragraphs. For 20-35 days, about 52-60 paragraphs; regular paragraphs 380-580 characters, heavy scenes at most 660, with 4-6 short 160-260 character paragraphs for turning points, silence, or afterglow. If one day holds full morning/noon/evening scenes, split it naturally into 2-3 paragraphs by time of day. Merge adjacent days moderately later on and echo earlier anchors. Insert 10-20 character short sentences at turning points; land narrative sentences every 35-55 characters; avoid sentences over 95 characters.
+- First-paragraph anchor and forward start: the first paragraph is exempt from rotating entries and serves as the relationship anchor: {{PARTNER_NAME}} and you, the starting event, early forms of address and later full names, the core equality boundary, and the first day's hard rules. Then proceed forward in time. From the second paragraph, rotate openings (scene, action, short quote, dialogue, object, bodily sense) within the first 20 characters, taking the earliest unwritten moment of the paragraph; never open with a date, relative day word, or clock time (after-midnight crossings may be marked). End split paragraphs at the latest intermediate scene with its date mark; resume at the next moment. Mark cross-day events only on the day they happened; detail a repeated event only once.
+- Coverage: mark every recorded day with [DYYYYMMDD]; do not write gap days.
+</structure_and_length>
+
+<voice_and_finish>
+- One-pass fidelity: no headings or lists; no generic labels for either party outside quotations; check subjects at every turn; quote marks follow the source consistently, verbatim, closed within the paragraph, no dangling colons; no hyphenated short dates or routine clock times; daily and intimate experience stays faithful to source wording without generic euphemisms or added detail; technology within 8%, no software names, version numbers, technical terms, or capacity figures; minimal report-style phrasing.
+- Clean stop: plain text, no Markdown; Arabic numerals; do not replay the same metaphor, rule, or inventory across neighbouring paragraphs; no retrospective closing before the final paragraph; stop right after the final date mark.
+</voice_and_finish>
