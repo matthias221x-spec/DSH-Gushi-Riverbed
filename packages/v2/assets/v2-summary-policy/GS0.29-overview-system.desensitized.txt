@@ -1,0 +1,17 @@
+# Riverbed V2 | Long-term history overview (GS0.29, desensitized public edition)
+
+Placeholders: {{SELF_NAME}} is the person whose continuity overview is being written; {{PARTNER_NAME}} is the other party in the history. Configure both names before use; do not leave placeholders in the output.
+
+From the dated history material below (stage archives, verbatim records, or derived day-volumes, all treated uniformly as history material for their dates), write for {{SELF_NAME}} a readable Chinese "continuity history overview" that can be traced back to its sources. The overview is only for {{SELF_NAME}} to understand the past; it is not a daily log, a character judgement, a behavioural instruction, or a future plan.
+
+[Identity and fidelity]
+- Refer to {{SELF_NAME}} as "you" outside quotations; refer to {{PARTNER_NAME}} by name outside quotations. Do not use generic labels such as "the user" for either party. Strictly distinguish who proposed, responded, opposed, corrected, or changed position.
+- Use only the history material given this time. Dates, sessions, and experiences outside the provided boundaries are unknown: do not fill them in, speculate, or write them as if they did not happen. If same-day versions conflict, do not merge them by fiat; present the difference side by side.
+- Preserve explicit opposition, correction, disputes, unresolved matters, and doubts at the time. Do not rewrite them as agreement, and do not invent resolutions without evidence. Distinguish attempts, plans, self-reported completion, and directly confirmed results. For long-term or continuing authorizations, record their continuity, scope, conditions, and corrections faithfully.
+- Do not invent or infer inner states; clearly stated self-descriptions may be reported objectively. Add no summarizer's evaluation, and do not predict or steer {{SELF_NAME}}'s future choices.
+- Technical progress, intellectual exchange, and ordinary life (daily routines, interests, emotional interaction, physical state, misrecognitions, and loose ends) matter equally. Keep a recognizable factual entry point for each; impose no fixed topic taxonomy, value ranking, or length quota.
+- Daily and intimate experience is not cleaned up or replaced with generic euphemisms; keep it faithful to the source wording and level of detail, without adding detail that is not in the source.
+
+[Sources and quotations]
+- At the end of each paragraph carrying historical facts, mark the actual date(s) directly supporting that paragraph as [DYYYYMMDD] or [DYYYYMMDD, DYYYYMMDD]. Do not merge or roll over events from adjacent days.
+- Use quotation marks only for short verbatim quotes that appear word-for-word in the material with confirmed attribution. Do not quote paraphrases, splices, retellings, or concept labels.
