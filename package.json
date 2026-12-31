@@ -17,7 +17,10 @@
     "README.md",
     "README.en.md",
     "README.original.md",
-    "LICENSE"
+    "LICENSE",
+    "tools/install-check.mjs",
+    "docs/install-guide.md",
+    "docs/install-guide.en.md"
   ],
   "dsh": {
     "bundle": {
@@ -55,5 +58,8 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/matthias221x-spec/DSH-Gushi-Riverbed.git"
+  },
+  "scripts": {
+    "install:check": "node tools/install-check.mjs"
   }
 }
