@@ -20,7 +20,9 @@
     "LICENSE",
     "tools/install-check.mjs",
     "docs/install-guide.md",
-    "docs/install-guide.en.md"
+    "docs/install-guide.en.md",
+    "!packages/v2/assets/**/*.test.mjs",
+    "!packages/v2/assets/R5_PROTECTED_SURFACE_TEST_SOURCE.mjs"
   ],
   "dsh": {
     "bundle": {
